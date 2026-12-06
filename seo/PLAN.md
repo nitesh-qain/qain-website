@@ -156,7 +156,7 @@ Strategy, principles and owner routine: [90-DAY-PLAN.md](90-DAY-PLAN.md). Why it
 **Week 6 (from Dec 07) — buyer due diligence**
 - [x] `[PR]` W6 Mon 12-07 — Page `/faq/` **plus** the post "How to Evaluate an Offshore QA Partner: A Buyer's Checklist", in one PR. FAQ: real buyer objections, not copies of the homepage Q&As (pricing and what moves the rate, NDA/IP, onboarding, what happens if an engineer leaves, reporting and communication, the two scheduling options, the 24-hour cycle, Loopsy, the Release Readiness Assessment), plus the **one Contract-to-Hire Q&A moved off the homepage in W1** (owner, 2026-10-31), worded neutrally with no "India-only" wording. `FAQPage` JSON-LD matching the visible text. Post: a checklist for evaluating *any* QA vendor (questions, red flags, what a good proposal contains); target `how to choose a qa outsourcing company`; links to `/faq/`. Link the FAQ from the footer (footer change: flag it in the PR). Branch `seo/page-faq-and-vendor-checklist`. — PR opened 2026-12-03 (run early — W5's queue was already clear): [#30](https://github.com/nitesh-qain/qain-website/pull/30), merged by the owner 2026-12-04, merge commit `e9dde3b`.
 - [x] `[AUTO]` W6 Tue 12-08 — Contextual internal links to `/offshore-qa/` from `/regions/us/`, `/regions/europe/`, `/services/` and the follow-the-sun, time-zones and nearshore-vs-offshore posts (body text only). Skip if W5 isn't merged. — done 2026-12-03, commit `5897119`. `/regions/us/`, `/regions/europe/`, and all 3 named posts already linked to `/offshore-qa/` (added when that page shipped in W5 Mon); only `/services/` was missing one — added to the existing "Two scheduling options, any time zone" bullet.
-- [ ] `[AUTO]` W6 Wed 12-09 — Orphan- and thin-page check: every page reachable in ≤3 clicks from the homepage; list pages under ~300 words in the report.
+- [x] `[AUTO]` W6 Wed 12-09 — Orphan- and thin-page check: every page reachable in ≤3 clicks from the homepage; list pages under ~300 words in the report. — done 2026-12-06 (run early, W6 Wed slot), report only, no code change. All 32 pages reachable within 2 clicks; no pages under 300 words (leanest: `/services/manual-testing/` 341, `/services/test-automation/` 350 — flagged as a watch item only). See `seo/reports/2026-12-06.md`.
 - [ ] `[AUTO]` W6 Thu 12-10 — Cannibalization audit (report only): list pages and posts that target the same query (especially pricing/cost/models and time zones) and propose which one owns each query. Write the proposals into the Content Backlog; don't change copy.
 
 **Week 7 (from Dec 14) — links and catch-up**
@@ -231,6 +231,7 @@ Sources: [TestingXperts — Why UK Businesses Outsource Software Testing in 2026
 
 ## Change Log
 
+- 2026-12-06 — W6 Wed orphan/thin-page check run (early, in-order). No orphans (all pages ≤2 clicks from home); no thin pages (<300 words); two service pages flagged as a watch item near the threshold. Report-only, no site change. See `seo/reports/2026-12-06.md`.
 - 2026-09-17 — Initial PLAN.md, RUNBOOK.md, and report scaffolding created — commit `c58f6fb`
 - 2026-09-17 — RUNBOOK verification steps adapted for headless cloud sandbox — commit `e862944`
 - 2026-09-17 — Phase 3 research pass #1 (competitor scan + tech news) completed manually ahead of automation go-live; findings above, 2 new Phase 4 topics added
