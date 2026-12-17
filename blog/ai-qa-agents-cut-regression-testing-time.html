@@ -359,6 +359,7 @@
         <h2>What this should change about evaluating a QA partner</h2>
         <p>A big regression-time claim is easy to say and hard to verify from the outside. The honest questions to ask a prospective QA partner aren't "do you use AI" &mdash; nearly everyone will say yes now &mdash; they're sharper than that: which parts of your regression suite does the agent actually own end-to-end versus merely assist with, what does human review still gate before a release ships, and can you see a before/after cycle-time number on a comparable suite, not just a vendor's general industry stat.</p>
         <p style="margin-top:12px;">This is also the thinking behind how we built <a href="/#loopsy" style="color:var(--accent-2); font-weight:700;">Loopsy</a>, our in-house AI QA platform: automation effort down, faster to build and maintain versus a hand-written framework, with engineers still reviewing what ships &mdash; not an unsupervised agent making the release call. The agentic layer should compress the mechanical part of regression, not remove the judgment call at the end of it.</p>
+        <p style="margin-top:12px;">All of this is about <em>using AI to test software</em>. If what you're shipping is itself an LLM-powered feature or agent, that's a different discipline &mdash; see how we approach <a href="../services/ai-llm-testing/">testing AI and LLM products</a> instead.</p>
       </div>
 
       <div class="story-block">
