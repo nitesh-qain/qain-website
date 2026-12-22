@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smoke Testing vs Sanity Testing for Mobile Apps: What to Automate First</title>
+<meta name="description" content="The difference between smoke and sanity testing for mobile apps, when to run each, and why a sanity suite is usually the best first thing to automate.">
+<link rel="canonical" href="https://www.qainfinity.com/blog/smoke-vs-sanity-testing-mobile-apps/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="QAInfinity">
+<meta property="og:title" content="Smoke Testing vs Sanity Testing for Mobile Apps: What to Automate First">
+<meta property="og:description" content="The difference between smoke and sanity testing for mobile apps, when to run each, and why a sanity suite is usually the best first thing to automate.">
+<meta property="og:url" content="https://www.qainfinity.com/blog/smoke-vs-sanity-testing-mobile-apps/">
+<meta property="og:image" content="https://www.qainfinity.com/assets/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smoke Testing vs Sanity Testing for Mobile Apps: What to Automate First">
+<meta name="twitter:description" content="The difference between smoke and sanity testing for mobile apps, when to run each, and why a sanity suite is usually the best first thing to automate.">
+<meta name="twitter:image" content="https://www.qainfinity.com/assets/og/default.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Smoke testing vs sanity testing for mobile apps: what to automate first", "description": "The difference between smoke and sanity testing for mobile apps, when to run each, and why a sanity suite is usually the best first thing to automate.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://www.qainfinity.com/blog/smoke-vs-sanity-testing-mobile-apps/", "author": {"@type": "Person", "name": "Nitesh Saxena", "url": "https://www.qainfinity.com/about/", "sameAs": ["https://www.linkedin.com/in/niteshsaxena1"]}, "publisher": {"@id": "https://www.qainfinity.com/#org"}, "image": "https://www.qainfinity.com/assets/og/default.png", "keywords": "smoke testing vs sanity testing, sanity testing mobile app, smoke testing mobile app, mobile test automation"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is sanity testing the same as smoke testing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Smoke testing checks that a build is stable enough to test. Sanity testing checks that the most important user flows still work after a change. Many teams run them together as one quick suite."}}, {"@type": "Question", "name": "Should sanity tests be automated?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, when they run on every build. Automated sanity tests give the same answer every time in minutes, and free your testers for exploratory testing."}}, {"@type": "Question", "name": "How many tests should a mobile sanity suite have?", "acceptedAnswer": {"@type": "Answer", "text": "Most teams start with five to fifteen end-to-end flows. The right number is the smallest set that would stop a release if any of them failed."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.qainfinity.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.qainfinity.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Smoke testing vs sanity testing for mobile apps: what to automate first", "item": "https://www.qainfinity.com/blog/smoke-vs-sanity-testing-mobile-apps/"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCRF8NCENT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-BCRF8NCENT');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Main"><a href="../../how-it-works/">How it works</a><a href="../../free-app-preview/">Free app preview</a><a href="../../case-studies/angara/">Case study</a><a href="../../faq/">FAQ</a><a href="../../blog/" aria-current="page">Blog</a><a href="../../about/">About</a><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call</a></nav>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap narrow">
+<div class="crumbs"><a href="../../">Home</a> / <a href="../../blog/">Blog</a></div>
+<h1>Smoke testing vs sanity testing for mobile apps: what to automate first</h1>
+<p class="meta">By <a href="../../about/">Nitesh Saxena</a> · 6 min read</p>
+</div></section>
+<section style="padding-top:44px"><div class="wrap narrow"><article class="prose">
+<div class="answer"><b>Short answer:</b> Smoke testing checks that a new build is stable enough to test at all. Sanity testing checks that the flows your users depend on, such as login, the core action and payment, still work after a change. For a mobile team starting automation, a sanity suite is usually the best first investment, because it covers the checks testers repeat by hand before every release.</div>
+
+<h2>What is smoke testing?</h2>
+<p>Smoke testing is a quick, shallow check on a fresh build. Does the app install? Does it launch without crashing? Do the main screens open? If a smoke test fails, the build goes back to the developers before anyone spends time testing it in detail.</p>
+<p>The name comes from hardware: switch the device on and see whether smoke comes out. The point is speed, not depth.</p>
+
+<h2>What is sanity testing?</h2>
+<p>Sanity testing goes one level deeper. It checks that the most important user flows still work after a change: a user can sign up, log in, do the thing your app exists for, and pay. A sanity test follows a real user journey from start to finish, so it catches the breakages that hurt users and revenue most.</p>
+<p>Many teams treat smoke and sanity testing as one combined check. That is fine. What matters is that the checks cover the flows you cannot ship without.</p>
+
+<h2>Smoke testing vs sanity testing at a glance</h2>
+<div class="scroll"><table>
+<thead><tr><th></th><th>Smoke testing</th><th>Sanity testing</th></tr></thead>
+<tbody>
+<tr><td>Question it answers</td><td>Is this build stable enough to test?</td><td>Do our critical user flows still work?</td></tr>
+<tr><td>Depth</td><td>Shallow: launch and open main screens</td><td>End-to-end journeys such as login to checkout</td></tr>
+<tr><td>When it runs</td><td>On every new build</td><td>On every build headed for release, and after key fixes</td></tr>
+<tr><td>Typical size</td><td>A handful of checks</td><td>Five to fifteen flows</td></tr>
+<tr><td>What a failure means</td><td>Reject the build</td><td>Block the release until the flow is fixed</td></tr>
+</tbody></table></div>
+
+<h2>Where regression testing fits</h2>
+<p>Regression testing is the wide net: it checks that nothing that worked before has broken, across the whole app. It is valuable, but a full regression suite is large, and building one is a long project. Sanity testing is the narrow, high-value slice of regression that you run most often.</p>
+
+<h2>Why a sanity suite is the best first thing to automate</h2>
+<p>If your team tests by hand today, the sanity flows are the ones your testers repeat on every build. That makes them the best candidates for automation, for three reasons.</p>
+<ul>
+<li><b>They repeat the most.</b> A flow checked on every build saves effort every time it runs on its own.</li>
+<li><b>They protect what matters.</b> A broken login or payment flow is the kind of bug users notice first.</li>
+<li><b>They are small enough to finish.</b> Five to fifteen flows can be automated and stable in weeks, not quarters, so you see results quickly.</li>
+</ul>
+<p>Once the sanity suite runs reliably, you can grow it towards wider regression coverage one flow at a time.</p>
+
+<h2>How to choose the flows for your mobile sanity suite</h2>
+<ol>
+<li>List what your testers check by hand before every release.</li>
+<li>Mark the flows that would stop a release if they broke.</li>
+<li>Add the flows that broke in recent releases.</li>
+<li>Keep the list short enough to run in minutes.</li>
+</ol>
+<p>Our <a href="../mobile-app-sanity-test-checklist/">mobile app sanity test checklist</a> walks through the flows most teams include.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>Is sanity testing the same as smoke testing?</summary><div class="ans"><p>No. Smoke testing checks that a build is stable enough to test. Sanity testing checks that the most important user flows still work after a change. Many teams run them together as one quick suite.</p></div></details><details><summary>Should sanity tests be automated?</summary><div class="ans"><p>Yes, when they run on every build. Automated sanity tests give the same answer every time in minutes, and free your testers for exploratory testing.</p></div></details><details><summary>How many tests should a mobile sanity suite have?</summary><div class="ans"><p>Most teams start with five to fifteen end-to-end flows. The right number is the smallest set that would stop a release if any of them failed.</p></div></details></div>
+</article>
+<div class="panel" style="margin-top:48px"><h2 style="font-size:clamp(24px,2.6vw,30px)">Want your critical flows automated in 30 days?</h2>
+<p class="lead" style="margin-top:12px">We build it with our AI-native platform, and you don’t pay until it’s live.</p>
+<div class="btn-row" style="margin-top:22px"><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call <span class="arrow">→</span></a><a class="btn btn-ghost" href="../../free-app-preview/">Get a free app preview</a></div>
+<p class="call-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 minutes with Nitesh, the founder. You leave with a written scope and a start date.</p></div>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<p style="margin-top:14px;max-width:360px">AI-native mobile app test automation. Your critical user flows automated in 30 days, and you don't pay until they're live.</p>
+<p style="margin-top:14px"><a href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a 30-minute call</a></p>
+</div>
+<div><h3>Service</h3><ul>
+<li><a href="../../how-it-works/">How it works</a></li>
+<li><a href="../../free-app-preview/">Free app preview</a></li>
+<li><a href="../../case-studies/angara/">Case study: Angara</a></li>
+<li><a href="../../faq/">FAQ</a></li>
+</ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../blog/">Blog</a></li>
+<li><a href="https://www.linkedin.com/company/qain-finity/" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul></div>
+<div><h3>Contact</h3><ul>
+<li><a href="mailto:info@qainfinity.com">info@qainfinity.com</a></li>
+<li><a href="https://wa.me/919540752593" target="_blank" rel="noopener">WhatsApp +91 95407 52593</a></li>
+<li>Gurugram, India</li>
+</ul></div>
+</div>
+<div class="foot-bottom"><span>© 2026 QAInfinity Private Limited · <a href="../../privacy/">Privacy policy</a></span><button class="motion-toggle" type="button" aria-pressed="false">Turn animations off</button></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/919540752593?text=Hi%20Nitesh%2C%20I%27d%20like%20to%20know%20more%20about%20QAInfinity%27s%20mobile%20test%20automation." target="_blank" rel="noopener" aria-label="Chat with QAInfinity on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-label">WhatsApp</span></a>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

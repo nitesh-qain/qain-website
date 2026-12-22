@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angara Case Study: Mobile Regression from 8 Hours to 2 | QAInfinity</title>
+<meta name="description" content="How QAInfinity automated regression testing for Angara, an online jewellery brand: mobile from 8 hours to about 2 on one device, or 3 to 7 minutes in parallel.">
+<link rel="canonical" href="https://www.qainfinity.com/case-studies/angara/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QAInfinity">
+<meta property="og:title" content="Angara Case Study: Mobile Regression from 8 Hours to 2 | QAInfinity">
+<meta property="og:description" content="How QAInfinity automated regression testing for Angara, an online jewellery brand: mobile from 8 hours to about 2 on one device, or 3 to 7 minutes in parallel.">
+<meta property="og:url" content="https://www.qainfinity.com/case-studies/angara/">
+<meta property="og:image" content="https://www.qainfinity.com/assets/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Angara Case Study: Mobile Regression from 8 Hours to 2 | QAInfinity">
+<meta name="twitter:description" content="How QAInfinity automated regression testing for Angara, an online jewellery brand: mobile from 8 hours to about 2 on one device, or 3 to 7 minutes in parallel.">
+<meta name="twitter:image" content="https://www.qainfinity.com/assets/og/default.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCRF8NCENT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-BCRF8NCENT');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Angara: mobile regression from a full day to about 2 hours", "description": "How QAInfinity automated regression testing for Angara, an online jewellery brand: mobile from 8 hours to about 2 on one device, or 3 to 7 minutes in parallel.", "url": "https://www.qainfinity.com/case-studies/angara/", "image": "https://www.qainfinity.com/assets/og/default.png", "author": {"@type": "Organization", "name": "QAInfinity", "url": "https://www.qainfinity.com/"}, "publisher": {"@id": "https://www.qainfinity.com/#org"}, "about": {"@type": "Organization", "name": "Angara"}}</script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Main"><a href="../../how-it-works/">How it works</a><a href="../../free-app-preview/">Free app preview</a><a href="../../case-studies/angara/" aria-current="page">Case study</a><a href="../../faq/">FAQ</a><a href="../../blog/">Blog</a><a href="../../about/">About</a><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="../../">Home</a> / Case study</div>
+<span class="cs-tag">Case study</span><img class="cs-logo" src="../../assets/clients/angara.webp" alt="Angara" width="170" height="22">
+<h1>Mobile regression, from a full day to about 2 hours.</h1>
+<p class="lead">How we automated release testing for Angara, an online fine jewellery brand.</p>
+</div></section>
+
+<section style="padding-top:48px"><div class="wrap cs-grid">
+<div class="prose">
+<h2 style="margin-top:0">The client</h2>
+<p>Angara sells fine gemstone jewellery online, and customers can customise each piece. Changing the stone, metal, setting or size can change both the price and the picture on screen, so one product is really many combinations that all have to be right.</p>
+<h2>The problem</h2>
+<ul><li>A regression pass took a full 8-hour working day, by hand, before every release.</li><li>Test cases weren’t written down, so checks varied from person to person.</li><li>Testers had little time left for exploratory work.</li></ul>
+<h2>What we did</h2>
+<ul><li><b>Wrote the tests down first.</b> We agreed each scenario, its steps and the expected result with Angara’s QA, development and product teams.</li><li><b>Automated the journeys that earn revenue.</b> We carried a chosen stone, setting and size from the product page through cart to order confirmation, with Appium on mobile and Selenium on web.</li><li><b>Checked what the customer sees.</b> Image comparison caught display problems that code-level checks miss.</li><li><b>Connected it to their CI.</b> We wired the suites into Jenkins, with a report for every build, and built them to run on one device or several in parallel.</li></ul>
+<h2>The result</h2>
+<table><thead><tr><th scope="col">Regression pass</th><th scope="col">By hand</th><th scope="col">Automated</th><th scope="col">In parallel</th></tr></thead><tbody><tr><th scope="row">Mobile</th><td>8 hours</td><td>About 2 hours, one device</td><td>3 to 7 minutes</td></tr><tr><th scope="row">Web</th><td>8 hours</td><td>About 30 minutes</td><td>About 3 minutes</td></tr></tbody></table>
+<p>Testers got time back for exploratory testing, and each run made the same checks every time.</p>
+</div>
+<aside class="card cs-facts"><h2>At a glance</h2><dl><dt>Client</dt><dd>Angara</dd><dt>Industry</dt><dd>Jewellery e-commerce</dd><dt>Scope</dt><dd>Mobile and web regression</dd><dt>Tools</dt><dd>Appium, Selenium, Sikuli, OpenCV, Jenkins, Allure</dd></dl></aside>
+</div></section>
+
+<section class="final"><div class="wrap">
+<h2>Want your release checks automated too?</h2><p class="lead">We start with your critical user flows, live in 30 days. You don’t pay until they are.</p>
+<div class="btn-row"><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call <span class="arrow">→</span></a><a class="btn btn-ghost" href="../../free-app-preview/">Get a free app preview</a></div>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<p style="margin-top:14px;max-width:360px">AI-native mobile app test automation. Your critical user flows automated in 30 days, and you don't pay until they're live.</p>
+<p style="margin-top:14px"><a href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a 30-minute call</a></p>
+</div>
+<div><h3>Service</h3><ul>
+<li><a href="../../how-it-works/">How it works</a></li>
+<li><a href="../../free-app-preview/">Free app preview</a></li>
+<li><a href="../../case-studies/angara/">Case study: Angara</a></li>
+<li><a href="../../faq/">FAQ</a></li>
+</ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../blog/">Blog</a></li>
+<li><a href="https://www.linkedin.com/company/qain-finity/" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul></div>
+<div><h3>Contact</h3><ul>
+<li><a href="mailto:info@qainfinity.com">info@qainfinity.com</a></li>
+<li><a href="https://wa.me/919540752593" target="_blank" rel="noopener">WhatsApp +91 95407 52593</a></li>
+<li>Gurugram, India</li>
+</ul></div>
+</div>
+<div class="foot-bottom"><span>© 2026 QAInfinity Private Limited · <a href="../../privacy/">Privacy policy</a></span><button class="motion-toggle" type="button" aria-pressed="false">Turn animations off</button></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/919540752593?text=Hi%20Nitesh%2C%20I%27d%20like%20to%20know%20more%20about%20QAInfinity%27s%20mobile%20test%20automation." target="_blank" rel="noopener" aria-label="Chat with QAInfinity on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-label">WhatsApp</span></a>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
