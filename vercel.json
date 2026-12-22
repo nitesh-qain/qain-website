@@ -3,78 +3,78 @@
   "redirects": [
     {
       "source": "/blog/agentic-qa-2026-release-cycle.html",
-      "destination": "/blog/",
+      "destination": "/blog/agentic-qa-2026-release-cycle/",
       "permanent": true
     },
     {
       "source": "/blog/ai-qa-agents-cut-regression-testing-time.html",
-      "destination": "/blog/",
+      "destination": "/blog/ai-qa-agents-cut-regression-testing-time/",
       "permanent": true
     },
     {
       "source": "/blog/follow-the-sun-qa-handoff-24-hour-dev-cycle.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/how-much-does-qa-outsourcing-cost.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/how-to-evaluate-offshore-qa-partner-buyers-checklist.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/how-to-test-fintech-payment-apps.html",
-      "destination": "/blog/",
+      "destination": "/blog/how-to-test-fintech-payment-apps/",
       "permanent": true
     },
     {
       "source": "/blog/how-to-test-llm-apps-ai-agents.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/how-to-test-online-gaming-platform.html",
-      "destination": "/blog/",
+      "destination": "/blog/how-to-test-online-gaming-platform/",
       "permanent": true
     },
     {
       "source": "/blog/in-house-vs-outsourced-qa-cost-risk-comparison.html",
-      "destination": "/blog/",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/blog/llm-as-a-judge-explained-evaluating-ai-output-at-scale.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/mobile-app-testing-checklist-on-demand-marketplace-apps.html",
-      "destination": "/blog/mobile-app-sanity-test-checklist/",
+      "destination": "/blog/mobile-app-testing-checklist-on-demand-marketplace-apps/",
       "permanent": true
     },
     {
       "source": "/blog/nearshore-vs-offshore-qa-uk-eu-india-partner.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/performance-testing-checklist-before-product-launch.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/qa-outsourcing-models-which-fits-your-stage.html",
-      "destination": "/blog/",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/blog/qa-outsourcing-time-zones-uk-au-apac-buyers-guide.html",
       "destination": "/blog/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/what-is-contract-to-hire-qa-staffing.html",
@@ -109,57 +109,57 @@
     {
       "source": "/industries/ecommerce/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/industries/fintech/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/industries/gaming/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/industries/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/industries/on-demand-apps/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/offshore-qa/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/pricing/",
       "destination": "/faq/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/regions/europe/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/regions/us/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/release-readiness/",
       "destination": "/free-app-preview/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/services/ai-llm-testing/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/services/dedicated-qa-engineers/",
@@ -169,12 +169,12 @@
     {
       "source": "/services/",
       "destination": "/how-it-works/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/services/manual-testing/",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/services/test-automation/",
