@@ -43,7 +43,7 @@
     },
     {
       "source": "/blog/in-house-vs-outsourced-qa-cost-risk-comparison.html",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/blog/cost-of-hiring-a-qa-engineer",
       "permanent": false
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "source": "/blog/qa-outsourcing-models-which-fits-your-stage.html",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/blog/staff-augmentation-vs-managed-team-vs-contract-to-hire",
       "permanent": false
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "source": "/blog/what-is-contract-to-hire-qa-staffing.html",
-      "destination": "/blog/",
+      "destination": "https://go.qainfinity.com/blog/what-is-contract-to-hire",
       "permanent": false
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "source": "/case-studies/contract-to-hire.html",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/blog/what-is-contract-to-hire",
       "permanent": false
     },
     {
@@ -98,12 +98,12 @@
     },
     {
       "source": "/case-studies/real-money-gaming.html",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/case-studies/mpl",
       "permanent": false
     },
     {
       "source": "/contract-to-hire/",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/",
       "permanent": false
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "source": "/services/dedicated-qa-engineers/",
-      "destination": "/",
+      "destination": "https://go.qainfinity.com/",
       "permanent": false
     },
     {
