@@ -83,7 +83,7 @@
     },
     {
       "source": "/case-studies/automation.html",
-      "destination": "/",
+      "destination": "/case-studies/angara/",
       "permanent": true
     },
     {
@@ -93,8 +93,8 @@
     },
     {
       "source": "/case-studies/",
-      "destination": "/",
-      "permanent": true
+      "destination": "/case-studies/angara/",
+      "permanent": false
     },
     {
       "source": "/case-studies/real-money-gaming.html",

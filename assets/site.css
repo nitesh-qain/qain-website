@@ -467,3 +467,13 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation:none
   .cmp tbody td.us{order:1}.cmp tbody th{order:0}.cmp tbody td:not(.us){order:2}
   .cmp tbody td.us::before{color:#0e7a4b}
 }
+
+/* Case study */
+.cs-tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:5px 13px;font:600 13px/1.4 var(--body);vertical-align:middle}
+.cs-logo{display:inline-block;height:20px;width:auto;margin-left:16px;vertical-align:middle}
+.proof .cs-tag,.page-hero .cs-tag{margin-bottom:18px}.proof .cs-logo,.page-hero .cs-logo{margin-bottom:18px}
+.cs-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
+.cs-facts h2{font-size:20px}.cs-facts dl{margin:14px 0 0}.cs-facts dt{font-size:14px;color:var(--muted);margin-top:14px}.cs-facts dd{margin:2px 0 0;font-weight:600;color:var(--ink)}
+@media(max-width:940px){.cs-grid{grid-template-columns:minmax(0,1fr);gap:32px}.cs-facts{order:-1}}
+@media(max-width:560px){.prose table{font-size:14px}}
+@media(min-width:941px) and (max-width:1100px){.nav a{padding:10px 8px;font-size:14px}}
