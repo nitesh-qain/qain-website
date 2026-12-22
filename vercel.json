@@ -1,0 +1,185 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/blog/agentic-qa-2026-release-cycle.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-qa-agents-cut-regression-testing-time.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/follow-the-sun-qa-handoff-24-hour-dev-cycle.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-much-does-qa-outsourcing-cost.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-evaluate-offshore-qa-partner-buyers-checklist.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-test-fintech-payment-apps.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-test-llm-apps-ai-agents.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-test-online-gaming-platform.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/in-house-vs-outsourced-qa-cost-risk-comparison.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/llm-as-a-judge-explained-evaluating-ai-output-at-scale.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mobile-app-testing-checklist-on-demand-marketplace-apps.html",
+      "destination": "/blog/mobile-app-sanity-test-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nearshore-vs-offshore-qa-uk-eu-india-partner.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/performance-testing-checklist-before-product-launch.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/qa-outsourcing-models-which-fits-your-stage.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/qa-outsourcing-time-zones-uk-au-apac-buyers-guide.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-contract-to-hire-qa-staffing.html",
+      "destination": "/blog/",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/automation.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/contract-to-hire.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/real-money-gaming.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/contract-to-hire/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/industries/ecommerce/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/fintech/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/gaming/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/on-demand-apps/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/offshore-qa/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/faq/",
+      "permanent": true
+    },
+    {
+      "source": "/regions/europe/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/regions/us/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/release-readiness/",
+      "destination": "/free-app-preview/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-llm-testing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/dedicated-qa-engineers/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services/",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
+      "source": "/services/manual-testing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/test-automation/",
+      "destination": "/how-it-works/",
+      "permanent": true
+    }
+  ]
+}

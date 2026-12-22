@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile App Sanity Test Checklist: The Flows to Automate First</title>
+<meta name="description" content="A checklist of the flows most mobile teams include in their sanity test suite, from install and login to payments, with tips on test data and scope.">
+<link rel="canonical" href="https://www.qainfinity.com/blog/mobile-app-sanity-test-checklist/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="QAInfinity">
+<meta property="og:title" content="Mobile App Sanity Test Checklist: The Flows to Automate First">
+<meta property="og:description" content="A checklist of the flows most mobile teams include in their sanity test suite, from install and login to payments, with tips on test data and scope.">
+<meta property="og:url" content="https://www.qainfinity.com/blog/mobile-app-sanity-test-checklist/">
+<meta property="og:image" content="https://www.qainfinity.com/assets/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mobile App Sanity Test Checklist: The Flows to Automate First">
+<meta name="twitter:description" content="A checklist of the flows most mobile teams include in their sanity test suite, from install and login to payments, with tips on test data and scope.">
+<meta name="twitter:image" content="https://www.qainfinity.com/assets/og/default.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mobile app sanity test checklist: the flows to automate first", "description": "A checklist of the flows most mobile teams include in their sanity test suite, from install and login to payments, with tips on test data and scope.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://www.qainfinity.com/blog/mobile-app-sanity-test-checklist/", "author": {"@type": "Person", "name": "Nitesh Saxena", "url": "https://www.qainfinity.com/about/", "sameAs": ["https://www.linkedin.com/in/niteshsaxena1"]}, "publisher": {"@id": "https://www.qainfinity.com/#org"}, "image": "https://www.qainfinity.com/assets/og/default.png", "keywords": "mobile app sanity test checklist, sanity testing checklist, mobile app testing checklist, sanity test cases mobile app"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should a mobile app sanity test include?", "acceptedAnswer": {"@type": "Answer", "text": "Install and launch, sign up and log in, the app’s core action, payments, and the screens users reach from notifications, plus any flow that broke in a recent release."}}, {"@type": "Question", "name": "How long should a sanity test run take?", "acceptedAnswer": {"@type": "Answer", "text": "Minutes, not hours. If it takes much longer, it has grown into a regression suite; move the less critical flows into a separate, less frequent run."}}, {"@type": "Question", "name": "Can sanity tests cover OTP and payments?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in a test environment with test phone numbers or an OTP bypass, and test cards or a payment sandbox."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.qainfinity.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.qainfinity.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Mobile app sanity test checklist: the flows to automate first", "item": "https://www.qainfinity.com/blog/mobile-app-sanity-test-checklist/"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCRF8NCENT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BCRF8NCENT');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Main"><a href="../../how-it-works/">How it works</a><a href="../../free-app-preview/">Free app preview</a><a href="../../faq/">FAQ</a><a href="../../blog/" aria-current="page">Blog</a><a href="../../about/">About</a><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call</a></nav>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap narrow">
+<div class="crumbs"><a href="../../">Home</a> / <a href="../../blog/">Blog</a></div>
+<h1>Mobile app sanity test checklist: the flows to automate first</h1>
+<p class="meta">By <a href="../../about/">Nitesh Saxena</a> · 5 min read</p>
+</div></section>
+<section style="padding-top:44px"><div class="wrap narrow"><article class="prose">
+<div class="answer"><b>Short answer:</b> A mobile sanity suite should cover the flows that would stop a release if they broke: install and launch, sign up and log in, the app’s core action, payments, and the screens users reach from notifications. Keep it to five to fifteen end-to-end flows that run in minutes.</div>
+
+<h2>How to use this checklist</h2>
+<p>Not every item belongs in every app’s suite. Go through the list with your testers, keep the flows that would block a release, and drop the rest. The goal is a short suite that runs on every build, not a complete test plan.</p>
+
+<h2>1. Install, launch and update</h2>
+<ul>
+<li>A fresh install opens to the first screen without crashing.</li>
+<li>The app opens again after being closed.</li>
+<li>Updating from the previous version keeps the user logged in, if your app promises that.</li>
+</ul>
+
+<h2>2. Sign up and log in</h2>
+<ul>
+<li>A new user can sign up with email or phone, using a test number or OTP bypass.</li>
+<li>A returning user can log in and log out.</li>
+<li>Password reset or OTP resend works for the test account.</li>
+</ul>
+
+<h2>3. The core action</h2>
+<p>This is the flow your app exists for, and it is the most important line in the suite.</p>
+<ul>
+<li>Marketplace or shopping: search, open an item, add it to the cart.</li>
+<li>Booking or services: choose a slot and confirm a booking.</li>
+<li>Social or content: create a post or message and see it appear.</li>
+<li>Gaming: join a match or start a level.</li>
+</ul>
+
+<h2>4. Payments</h2>
+<ul>
+<li>Checkout completes with a test card in the test environment.</li>
+<li>A wallet top-up or subscription purchase completes, if your app has one.</li>
+<li>The confirmation screen and order history show the new order.</li>
+</ul>
+
+<h2>5. Profile, settings and notifications</h2>
+<ul>
+<li>A user can edit a key profile field and see the change saved.</li>
+<li>The main screen a push notification links to opens correctly.</li>
+</ul>
+
+<h2>6. Your known weak spots</h2>
+<p>Add the flows that broke in your last few releases. If a bug reached users once, a sanity test makes sure that exact flow never breaks quietly again.</p>
+
+<h2>Test data you will need</h2>
+<ul>
+<li>Test accounts for each user type in scope.</li>
+<li>Test cards or sandbox payment methods.</li>
+<li>Test phone numbers or an OTP bypass for the test environment.</li>
+<li>Seed data, such as a product or slot that is always available.</li>
+</ul>
+<p>Preparing this data before automation starts is the single biggest thing you can do to keep a 30-day timeline. Read more in our guide to <a href="../manual-qa-to-mobile-test-automation/">moving from manual QA to mobile test automation</a>.</p>
+
+<h2>Want to see your first flows automated?</h2>
+<p>Send us your app link and we will automate one or two flows from this checklist for free. <a href="../../free-app-preview/">Get a free app preview</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>What should a mobile app sanity test include?</summary><div class="ans"><p>Install and launch, sign up and log in, the app’s core action, payments, and the screens users reach from notifications, plus any flow that broke in a recent release.</p></div></details><details><summary>How long should a sanity test run take?</summary><div class="ans"><p>Minutes, not hours. If it takes much longer, it has grown into a regression suite; move the less critical flows into a separate, less frequent run.</p></div></details><details><summary>Can sanity tests cover OTP and payments?</summary><div class="ans"><p>Yes, in a test environment with test phone numbers or an OTP bypass, and test cards or a payment sandbox.</p></div></details></div>
+</article>
+<div class="panel" style="margin-top:48px"><h2 style="font-size:clamp(24px,2.6vw,30px)">Want your sanity suite live in 30 days?</h2>
+<p class="lead" style="margin-top:12px">We build it with our AI-native platform, and you don’t pay until it’s live.</p>
+<div class="btn-row" style="margin-top:22px"><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call <span class="arrow">→</span></a><a class="btn btn-ghost" href="../../free-app-preview/">Get a free app preview</a></div>
+<p class="call-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 minutes with Nitesh, the founder. You leave with a written scope and a start date.</p></div>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="brand" href="../../" aria-label="QAInfinity home"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<p style="margin-top:14px;max-width:360px">AI-native mobile app test automation. Your sanity suite live in 30 days, and you don't pay until it is.</p>
+<p style="margin-top:14px"><a href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a 30-minute call</a></p>
+</div>
+<div><h3>Service</h3><ul>
+<li><a href="../../how-it-works/">How it works</a></li>
+<li><a href="../../free-app-preview/">Free app preview</a></li>
+<li><a href="../../faq/">FAQ</a></li>
+</ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../blog/">Blog</a></li>
+<li><a href="https://www.linkedin.com/company/qain-finity/" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul></div>
+<div><h3>Contact</h3><ul>
+<li><a href="mailto:info@qainfinity.com">info@qainfinity.com</a></li>
+<li><a href="https://wa.me/919540752593" target="_blank" rel="noopener">WhatsApp +91 95407 52593</a></li>
+<li>Gurugram, India</li>
+</ul></div>
+</div>
+<div class="foot-bottom"><span>© 2026 QAInfinity Private Limited</span><button class="motion-toggle" type="button" aria-pressed="false">Turn animations off</button></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/919540752593?text=Hi%20Nitesh%2C%20I%27d%20like%20to%20know%20more%20about%20QAInfinity%27s%20mobile%20test%20automation." target="_blank" rel="noopener" aria-label="Chat with QAInfinity on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-label">WhatsApp</span></a>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

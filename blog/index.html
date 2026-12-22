@@ -3,643 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCRF8NCENT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BCRF8NCENT');
-</script>
-
-<title>Blog &mdash; QAInfinity</title>
-<meta name="description" content="QAINfinity's blog on QA outsourcing, test automation, and quality engineering &mdash; grounded, cited analysis for startup and scaleup teams in the UK, Europe, Australia/NZ, and APAC.">
+<title>Mobile Test Automation Blog | QAInfinity</title>
+<meta name="description" content="Guides on mobile sanity testing, smoke testing and moving from manual QA to mobile test automation, for small and mid-size product teams.">
 <link rel="canonical" href="https://www.qainfinity.com/blog/">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="QAINfinity">
-<meta property="og:title" content="Blog &mdash; QAInfinity">
-<meta property="og:description" content="QAINfinity's blog on QA outsourcing, test automation, and quality engineering &mdash; grounded, cited analysis for startup and scaleup teams in the UK, Europe, Australia/NZ, and APAC.">
+<meta property="og:site_name" content="QAInfinity">
+<meta property="og:title" content="Mobile Test Automation Blog | QAInfinity">
+<meta property="og:description" content="Guides on mobile sanity testing, smoke testing and moving from manual QA to mobile test automation, for small and mid-size product teams.">
 <meta property="og:url" content="https://www.qainfinity.com/blog/">
 <meta property="og:image" content="https://www.qainfinity.com/assets/og/default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Blog &mdash; QAINfinity">
-<meta name="twitter:description" content="QAINfinity's blog on QA outsourcing, test automation, and quality engineering &mdash; grounded, cited analysis for startup and scaleup teams in the UK, Europe, Australia/NZ, and APAC.">
+<meta name="twitter:title" content="Mobile Test Automation Blog | QAInfinity">
+<meta name="twitter:description" content="Guides on mobile sanity testing, smoke testing and moving from manual QA to mobile test automation, for small and mid-size product teams.">
 <meta name="twitter:image" content="https://www.qainfinity.com/assets/og/default.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "QAInfinity",
-  "url": "https://www.qainfinity.com/",
-  "logo": "https://www.qainfinity.com/assets/og/default.png",
-  "email": "info@qainfinity.com",
-  "telephone": "+91-9540752593",
-  "sameAs": [
-    "https://www.linkedin.com/company/qain-finity/"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.qainfinity.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Blog"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "url": "https://www.qainfinity.com/blog/how-to-evaluate-offshore-qa-partner-buyers-checklist.html", "name": "How to Choose a QA Outsourcing Company: A Buyer's Checklist"},
-    {"@type": "ListItem", "position": 2, "url": "https://www.qainfinity.com/blog/how-much-does-qa-outsourcing-cost.html", "name": "How Much Does QA Outsourcing Cost in 2026? Market Rates and What Drives Them"},
-    {"@type": "ListItem", "position": 3, "url": "https://www.qainfinity.com/blog/llm-as-a-judge-explained-evaluating-ai-output-at-scale.html", "name": "LLM-as-a-Judge Explained: How to Evaluate AI Output at Scale"},
-    {"@type": "ListItem", "position": 4, "url": "https://www.qainfinity.com/blog/mobile-app-testing-checklist-on-demand-marketplace-apps.html", "name": "Mobile App Testing Checklist for On-Demand and Marketplace Apps"},
-    {"@type": "ListItem", "position": 5, "url": "https://www.qainfinity.com/blog/how-to-test-fintech-payment-apps.html", "name": "How to Test Fintech and Payment Apps: Ledgers, Retries and Reconciliation"},
-    {"@type": "ListItem", "position": 6, "url": "https://www.qainfinity.com/blog/how-to-test-online-gaming-platform.html", "name": "How to Test an Online Gaming Platform: A QA Guide"},
-    {"@type": "ListItem", "position": 7, "url": "https://www.qainfinity.com/blog/how-to-test-llm-apps-ai-agents.html", "name": "How to Test LLM Apps and AI Agents: Evals, LLM-as-a-Judge and Regression Sets"},
-    {"@type": "ListItem", "position": 8, "url": "https://www.qainfinity.com/blog/nearshore-vs-offshore-qa-uk-eu-india-partner.html", "name": "Nearshore vs. Offshore QA: What UK/EU Buyers Actually Get with an India-Based Partner"},
-    {"@type": "ListItem", "position": 9, "url": "https://www.qainfinity.com/blog/qa-outsourcing-models-which-fits-your-stage.html", "name": "QA Outsourcing Isn't One Thing: Managed Team vs. Staff Augmentation vs. Contract-to-Hire"},
-    {"@type": "ListItem", "position": 10, "url": "https://www.qainfinity.com/blog/agentic-qa-2026-release-cycle.html", "name": "Agentic QA in 2026: What Autonomous Test Agents Actually Change for Your Release Cycle"},
-    {"@type": "ListItem", "position": 11, "url": "https://www.qainfinity.com/blog/qa-outsourcing-time-zones-uk-au-apac-buyers-guide.html", "name": "A Buyer's Guide to QA Outsourcing Time Zones: Working Across UK/AU/APAC Hours"},
-    {"@type": "ListItem", "position": 12, "url": "https://www.qainfinity.com/blog/in-house-vs-outsourced-qa-cost-risk-comparison.html", "name": "In-House vs. Outsourced QA: A Cost and Risk Comparison for Startups"},
-    {"@type": "ListItem", "position": 13, "url": "https://www.qainfinity.com/blog/follow-the-sun-qa-handoff-24-hour-dev-cycle.html", "name": "The Follow-the-Sun QA Handoff: A 24-Hour Dev Cycle, Not an Overnight Gap"},
-    {"@type": "ListItem", "position": 14, "url": "https://www.qainfinity.com/blog/ai-qa-agents-cut-regression-testing-time.html", "name": "How AI QA Agents Are Cutting Regression Testing Time"},
-    {"@type": "ListItem", "position": 15, "url": "https://www.qainfinity.com/blog/performance-testing-checklist-before-product-launch.html", "name": "Performance Testing Checklist Before Your Next Product Launch"},
-    {"@type": "ListItem", "position": 16, "url": "https://www.qainfinity.com/blog/what-is-contract-to-hire-qa-staffing.html", "name": "What Is Contract-to-Hire QA Staffing (and Why It Reduces Hiring Risk)"}
-  ]
-}
-</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&display=swap">
-<style>
-  :root {
-    --bg: #f7f7fb; --surface: #ffffff; --surface-2: #eef0f7;
-    --text: #14151d; --text-dim: #565c6d; --border: rgba(20,21,29,0.09);
-    --accent-1: #4338ca; --accent-2: #7c3aed; --accent-3: #0891b2; --good: #0f766e;
-    --glow-a: rgba(79,70,229,0.16); --glow-b: rgba(139,92,246,0.12);
-    --shadow: 0 1px 2px rgba(20,21,29,0.06);
-    --logo-ink: #20255c; --logo-line: #3f7373; --term-accent: #0E7A4B;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0a0b12; --surface: #12141f; --surface-2: #181b28;
-      --text: #f2f3f8; --text-dim: #9ba1b4; --border: rgba(255,255,255,0.08);
-      --accent-1: #4f46e5; --accent-2: #8b5cf6; --accent-3: #22d3ee; --good: #34d399;
-      --glow-a: rgba(79,70,229,0.35); --glow-b: rgba(139,92,246,0.22);
-      --shadow: 0 1px 2px rgba(0,0,0,0.4);
-      --logo-ink: #eef0fb; --logo-line: #5fd0d0; --term-accent: #35E28A;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #0a0b12; --surface: #12141f; --surface-2: #181b28;
-    --text: #f2f3f8; --text-dim: #9ba1b4; --border: rgba(255,255,255,0.08);
-    --accent-1: #4f46e5; --accent-2: #8b5cf6; --accent-3: #22d3ee; --good: #34d399;
-    --glow-a: rgba(79,70,229,0.35); --glow-b: rgba(139,92,246,0.22);
-    --shadow: 0 1px 2px rgba(0,0,0,0.4);
-    --logo-ink: #eef0fb; --logo-line: #5fd0d0; --term-accent: #35E28A;
-  }
-  :root[data-theme="light"] {
-    --bg: #f7f7fb; --surface: #ffffff; --surface-2: #eef0f7;
-    --text: #14151d; --text-dim: #565c6d; --border: rgba(20,21,29,0.09);
-    --accent-1: #4338ca; --accent-2: #7c3aed; --accent-3: #0891b2; --good: #0f766e;
-    --glow-a: rgba(79,70,229,0.16); --glow-b: rgba(139,92,246,0.12);
-    --shadow: 0 1px 2px rgba(20,21,29,0.06);
-    --logo-ink: #20255c; --logo-line: #3f7373; --term-accent: #0E7A4B;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: var(--bg); color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
-  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.09em; text-transform: uppercase; font-size: 12px; }
-  h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; margin: 0; }
-  p { color: var(--text-dim); line-height: 1.6; margin: 0; }
-  a { color: inherit; text-decoration: none; }
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 
-  nav {
-    position: sticky; top: 0; z-index: 20;
-    background: color-mix(in srgb, var(--bg) 82%, transparent);
-    backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
-  }
-  .nav-row { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; max-width: 1120px; margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .brand-icon { display: block; flex-shrink: 0; }
-  .brand-word { font-family: 'JetBrains Mono', ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; color: var(--logo-ink); }
-  .brand-word .accent { color: var(--term-accent); }
-  .btn-grad {
-    padding: 10px 20px; border-radius: 999px; font-size: 14.5px; font-weight: 700;
-    background: linear-gradient(95deg, var(--accent-1), var(--accent-2));
-    color: #fff; display: inline-block; box-shadow: var(--shadow);
-  }
-  .btn-outline {
-    padding: 9px 18px; border-radius: 999px; font-size: 14px; font-weight: 700;
-    border: 1px solid var(--border); color: var(--text-dim); display: inline-flex; align-items: center; gap: 6px;
-  }
-  .nav-links { display: flex; gap: 26px; font-size: 14px; color: var(--text-dim); }
-  .nav-links a { white-space: nowrap; }
-  .nav-links a:hover { color: var(--text); }
-
-  .hero { position: relative; padding: 84px 0 60px; overflow: hidden; }
-  .hero::before {
-    content: ""; position: absolute; inset: -20% -10% -20% -10%;
-    background: radial-gradient(circle at 50% 20%, var(--glow-a), var(--glow-b) 40%, transparent 70%);
-    z-index: -1;
-  }
-  .eyebrow { color: var(--accent-2); margin-bottom: 16px; display: block; }
-  .hero h1 { font-size: 46px; max-width: 640px; }
-  .hero p.lede { max-width: 560px; margin-top: 18px; font-size: 17px; }
-
-  section { padding: 0 0 90px; }
-  .case {
-    display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px;
-    padding: 48px 0; border-top: 1px solid var(--border);
-  }
-  .case:first-of-type { border-top: none; }
-  .case-tag { color: var(--accent-2); margin-bottom: 14px; display: block; }
-  .case h2 { font-size: 28px; margin-bottom: 14px; }
-  .case-meta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
-  .case-meta span {
-    font-size: 12.5px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-dim);
-  }
-  .case-body dt { font-weight: 700; color: var(--text); font-size: 14px; margin-top: 18px; }
-  .case-body dt:first-child { margin-top: 0; }
-  .case-body dd { margin: 6px 0 0; font-size: 15px; color: var(--text-dim); }
-  .result-card {
-    margin-top: 20px; padding: 18px 20px; border-radius: 14px;
-    background: var(--surface-2); border: 1px solid var(--border);
-    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
-  }
-  .result-card .big { font-size: 30px; font-weight: 800; color: var(--accent-2); font-variant-numeric: tabular-nums; }
-  .result-card .small { font-size: 13.5px; color: var(--text-dim); }
-
-  .closing {
-    text-align: center; border-radius: 24px; padding: 60px 40px;
-    background: linear-gradient(160deg, var(--surface-2), var(--surface));
-    border: 1px solid var(--border); position: relative; overflow: hidden;
-  }
-  .closing::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 0%, var(--glow-a), transparent 60%); pointer-events: none; }
-  .closing h2 { font-size: 30px; max-width: 520px; margin: 0 auto 14px; position: relative; }
-  .closing p { position: relative; max-width: 460px; margin: 0 auto 28px; }
-
-  footer { padding: 30px 0 50px; border-top: 1px solid var(--border); }
-  .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--text-dim); }
-
-  @media (max-width: 900px) {
-    .nav-links { display: none; }
-  }
-  @media (max-width: 800px) {
-    .hero h1 { font-size: 34px; }
-    .case { grid-template-columns: 1fr; gap: 20px; }
-    .wrap { padding: 0 20px; }
-  }
-  .foot-legal { font-size: 12px; color: var(--text-dim); margin: 14px 0 0; }
-  .skip-link {
-    position: absolute; left: -9999px; top: 0; z-index: 1000;
-    background: var(--surface); color: var(--text); padding: 10px 18px;
-    border-radius: 0 0 10px 0; border: 1px solid var(--border); font-weight: 700; font-size: 14px;
-  }
-  .skip-link:focus { left: 0; }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "QAInfinity blog", "url": "https://www.qainfinity.com/blog/", "publisher": {"@id": "https://www.qainfinity.com/#org"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCRF8NCENT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BCRF8NCENT');</script>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="../" aria-label="QAInfinity home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Main"><a href="../how-it-works/">How it works</a><a href="../free-app-preview/">Free app preview</a><a href="../faq/">FAQ</a><a href="../blog/" aria-current="page">Blog</a><a href="../about/">About</a><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call</a></nav>
+</div></header>
+<main id="main">
 
-<nav>
-  <div class="nav-row">
-    <a class="brand" href="/" aria-label="QAINfinity">
-      <svg class="brand-icon" width="36" height="36" viewBox="0 0 120 120" aria-hidden="true">
-        <rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/>
-        <text x="14" y="76" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="700" font-size="46" fill="#6B7280">$</text>
-        <polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/>
-      </svg>
-      <span class="brand-word">qain<span class="accent">finity</span></span>
-    </a>
-    <div class="nav-links">
-      <a href="/#services">Services</a>
-      <a href="/industries/">Industries</a>
-      <a href="index.html">Blog</a>
-      <a href="../case-studies/">Case Studies</a>
-      <a href="/#loopsy">Loopsy</a>
-      <a href="/#faq">FAQ</a>
-    </div>
-    <a class="btn-grad" href="/#contact">Contact / Book a Consult</a>
-  </div>
-</nav>
-
-<section class="hero" id="main-content">
-  <div class="wrap">
-    <span class="mono eyebrow">Blog</span>
-    <h1>Grounded analysis on QA outsourcing and quality engineering.</h1>
-    <p class="lede">Cited, no-fluff posts on the cost, risk, and decision-making behind QA outsourcing &mdash; written for startup and scaleup teams in the UK, Europe, Australia/NZ, and APAC. See also our <a href="../case-studies/" style="color:var(--accent-2); font-weight:700;">case studies</a> from real engagements.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Buyer's Guide</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published December 3, 2026</p>
-        <h2><a href="how-to-evaluate-offshore-qa-partner-buyers-checklist.html">How to Choose a QA Outsourcing Company: A Buyer's Checklist</a></h2>
-        <p>What several independent due-diligence guides agree on: how to check bench quality, what to put in writing before pricing, security and IP questions, red flags, and why a short paid pilot beats a sales deck.</p>
-        <div class="case-meta"><span>Due Diligence</span><span>Vendor Evaluation</span><span>QA Outsourcing</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Staffing, not the pitch deck</dt>
-          <dd>How a vendor recruits and evaluates its own QA engineers predicts future quality better than a sales deck, per independent staffing-due-diligence guides.</dd>
-          <dt>Get it in writing</dt>
-          <dd>SLAs, KPIs, escalation paths, and NDA/IP terms belong in the contract or SOW &mdash; not a verbal understanding from a sales call.</dd>
-          <dt>Pilot before you commit</dt>
-          <dd>A focused 2&ndash;4 week paid trial against a real feature is the one recommendation every guide surveyed agreed on.</dd>
-        </dl>
-        <div class="result-card"><span class="big">2&ndash;4 wks</span><span class="small">the paid-pilot window independent due-diligence guides recommend before a larger commitment</span></div>
-        <a href="how-to-evaluate-offshore-qa-partner-buyers-checklist.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How to Choose a QA Outsourcing Company: A Buyer's Checklist">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Cost &amp; Pricing</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 23, 2026</p>
-        <h2><a href="how-much-does-qa-outsourcing-cost.html">How Much Does QA Outsourcing Cost in 2026? Market Rates and What Drives Them</a></h2>
-        <p>2026 rate benchmarks by region and pricing model, what actually moves the number beyond the headline rate, and how any of it compares to a fully-loaded in-house hire &mdash; cited throughout.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Pricing</span><span>Market Rates</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The spread</dt>
-          <dd>2026 vendor guides put blended QA hourly rates at roughly $15&ndash;45/hr for India and $30&ndash;85/hr for Eastern Europe, with US onshore contractors at $80&ndash;180/hr.</dd>
-          <dt>The model matters as much as the region</dt>
-          <dd>Hourly/time-and-materials, fixed-price, dedicated team, and managed service each shift who carries the risk &mdash; a flat comparison of hourly numbers alone misses that.</dd>
-          <dt>What a rate card skips</dt>
-          <dd>Onboarding time (2&ndash;4 weeks to full pace, per industry guides) and working-hours overlap both move real cost in ways the headline rate doesn't show.</dd>
-        </dl>
-        <div class="result-card"><span class="big">$15&ndash;180/hr</span><span class="small">the full 2026 market spread across region and seniority &mdash; before picking a pricing model</span></div>
-        <a href="how-much-does-qa-outsourcing-cost.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How Much Does QA Outsourcing Cost in 2026? Market Rates and What Drives Them">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; LLM Evaluation</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 19, 2026</p>
-        <h2><a href="llm-as-a-judge-explained-evaluating-ai-output-at-scale.html">LLM-as-a-Judge Explained: How to Evaluate AI Output at Scale</a></h2>
-        <p>What LLM-as-a-judge actually measures, how well it agrees with human reviewers, the position- and length-bias research behind it, and how to calibrate a judge model before trusting it at scale.</p>
-        <div class="case-meta"><span>AI &amp; Automation</span><span>LLM Evaluation</span><span>Research Deep Dive</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Agreement with humans</dt>
-          <dd>GPT-4's agreement with human preference on MT-Bench/Chatbot Arena landed around 80%+, roughly matching human-human agreement &mdash; per the foundational 2023 study that introduced LLM-as-a-judge.</dd>
-          <dt>It's task-dependent</dt>
-          <dd>On harder, context-grounded grading, even the best-tested judge model reached only about 55% consistent accuracy in a 2025 benchmark &mdash; a very different result from open-ended chat grading.</dd>
-          <dt>Calibrate, don't assume</dt>
-          <dd>Use chance-corrected agreement (Cohen's kappa) against a human-labeled sample, not raw percent agreement, and re-check periodically for drift.</dd>
-        </dl>
-        <div class="result-card"><span class="big">~80%</span><span class="small">GPT-4's agreement with human preference on MT-Bench/Chatbot Arena, per Zheng et al.'s 2023 study</span></div>
-        <a href="llm-as-a-judge-explained-evaluating-ai-output-at-scale.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: LLM-as-a-Judge Explained: How to Evaluate AI Output at Scale">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; On-Demand &amp; Marketplace QA</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 18, 2026</p>
-        <h2><a href="mobile-app-testing-checklist-on-demand-marketplace-apps.html">Mobile App Testing Checklist for On-Demand and Marketplace Apps</a></h2>
-        <p>Real-time matching and dispatch timing, GPS accuracy by device, push-notification failures caused by OEM battery management, network conditions beyond office Wi-Fi, and recurring peak-load drills.</p>
-        <div class="case-meta"><span>Industry &amp; AI</span><span>On-Demand QA</span><span>Mobile QA</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Matching timing</dt>
-          <dd>Uber's own docs flag that a driver-status update needs to land within seconds of trip creation, or the flow can time out.</dd>
-          <dt>GPS accuracy</dt>
-          <dd>Location accuracy varies by device and degrades in dense urban areas &mdash; exactly where on-demand demand concentrates.</dd>
-          <dt>Notification failures</dt>
-          <dd>OEM battery management (documented per-manufacturer by dontkillmyapp.com) can silently block background push delivery.</dd>
-        </dl>
-        <div class="result-card"><span class="big">Weekly</span><span class="small">how often Uber runs live load-testing drills against production-like traffic, per its own engineering blog</span></div>
-        <a href="mobile-app-testing-checklist-on-demand-marketplace-apps.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: Mobile App Testing Checklist for On-Demand and Marketplace Apps">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Fintech QA</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 17, 2026</p>
-        <h2><a href="how-to-test-fintech-payment-apps.html">How to Test Fintech and Payment Apps: Ledgers, Retries and Reconciliation</a></h2>
-        <p>Idempotency and retry-safe payment requests, duplicate webhook handling, ledger-to-processor reconciliation, and the sandbox limits generic checklists skip.</p>
-        <div class="case-meta"><span>Industry &amp; AI</span><span>Fintech QA</span><span>Payments Testing</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Idempotency</dt>
-          <dd>A retried payment request should return the original result, not create a second one &mdash; Stripe's own docs retain an idempotency key's response for at least 24 hours to make that possible.</dd>
-          <dt>Reconciliation</dt>
-          <dd>A duplicate webhook doesn't always double-charge, but it can double-count in the ledger &mdash; the mismatch rarely throws an error and surfaces weeks later instead.</dd>
-          <dt>Sandbox limits</dt>
-          <dd>Sandbox test cards cover most of a payment flow, but challenge steps like card-issuer authentication behave differently with a real card in the loop.</dd>
-        </dl>
-        <div class="result-card"><span class="big">24 hours</span><span class="small">how long Stripe retains an idempotency key's response so a retry can't create a second charge</span></div>
-        <a href="how-to-test-fintech-payment-apps.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How to Test Fintech and Payment Apps: Ledgers, Retries and Reconciliation">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Gaming QA</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 12, 2026</p>
-        <h2><a href="how-to-test-online-gaming-platform.html">How to Test an Online Gaming Platform: A QA Guide</a></h2>
-        <p>Wallet and bet-settlement integrity under concurrency, load testing for tournament spikes, device coverage built from real usage, and responsible-gaming and fraud edge cases.</p>
-        <div class="case-meta"><span>Industry &amp; AI</span><span>Gaming QA</span><span>Load Testing</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Concurrency spikes</dt>
-          <dd>A new event or expansion can push concurrent players up by as much as 40% &mdash; enough to overwhelm a server pool only ever tested against an ordinary day.</dd>
-          <dt>Payments and fraud</dt>
-          <dd>Sandbox gateways hide failures real cards surface, and a confusing payment error can prompt a retry pattern that trips a fraud filter on its own.</dd>
-          <dt>Responsible gaming</dt>
-          <dd>Age-verification, deposit-limit, and self-exclusion flows need the same functional rigor as a payment flow &mdash; a missing or broken one is a licensing risk, not just a UX gap.</dd>
-        </dl>
-        <div class="result-card"><span class="big">Up to 40%</span><span class="small">concurrency surge a tournament or event can produce, per QAwerk's game performance testing guide</span></div>
-        <a href="how-to-test-online-gaming-platform.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How to Test an Online Gaming Platform: A QA Guide">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; LLM Testing</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published November 10, 2026</p>
-        <h2><a href="how-to-test-llm-apps-ai-agents.html">How to Test LLM Apps and AI Agents: Evals, LLM-as-a-Judge and Regression Sets</a></h2>
-        <p>Deterministic checks first, calibrated LLM-as-a-judge scoring, step-level agent evaluation, and regression testing for non-deterministic, frequently-changing prompts and models.</p>
-        <div class="case-meta"><span>AI &amp; Automation</span><span>LLM Testing</span><span>Agent Evals</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Grade with code first</dt>
-          <dd>Run cheap, deterministic checks before reaching for an LLM judge &mdash; reserve judge-based grading for the qualitative slice a rule genuinely can't score.</dd>
-          <dt>Calibrate the judge</dt>
-          <dd>An LLM-as-a-judge setup is only trustworthy once it's checked against real human-labeled examples and monitored for drift and bias over time.</dd>
-          <dt>Test for non-determinism</dt>
-          <dd>The same prompt can give a different answer twice &mdash; run each case multiple times and compare an averaged score against a tolerance band, not one run.</dd>
-        </dl>
-        <div class="result-card"><span class="big">20&ndash;60</span><span class="small">model calls a single agent task can involve before a final answer, per DigitalOcean's LLM-as-a-judge guide</span></div>
-        <a href="how-to-test-llm-apps-ai-agents.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How to Test LLM Apps and AI Agents: Evals, LLM-as-a-Judge and Regression Sets">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Nearshore vs Offshore</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 7, 2026</p>
-        <h2><a href="nearshore-vs-offshore-qa-uk-eu-india-partner.html">Nearshore vs. Offshore QA: What UK/EU Buyers Actually Get with an India-Based Partner</a></h2>
-        <p>UK/EU buyers often assume "nearshore" means Eastern Europe and India is only a cost play &mdash; here's the actual rate, overlap, and GDPR-transfer comparison, run honestly in both directions.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Nearshore vs Offshore</span><span>UK &amp; EU Buyers</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The label mismatch</dt>
-          <dd>For UK/EU buyers, "nearshore" typically means Eastern Europe &mdash; India is offshore, whatever a vendor's marketing calls it.</dd>
-          <dt>The real gap</dt>
-          <dd>Blended Eastern-Europe nearshore QA rates run roughly 2x blended India rates, while India's IST offset to the UK (4.5&ndash;5.5 hrs) already gives a natural full-working-day overlap.</dd>
-          <dt>What nearshore does win</dt>
-          <dd>Zero GDPR cross-border transfer paperwork &mdash; India has no EU adequacy decision, so an India-based engagement needs SCCs plus a DPA instead.</dd>
-        </dl>
-        <div class="result-card"><span class="big">~2x</span><span class="small">typical blended-rate gap between Eastern-Europe nearshore and India offshore QA, 2026 industry estimates</span></div>
-        <a href="nearshore-vs-offshore-qa-uk-eu-india-partner.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: Nearshore vs. Offshore QA: What UK/EU Buyers Actually Get with an India-Based Partner">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Engagement Models</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 6, 2026</p>
-        <h2><a href="qa-outsourcing-models-which-fits-your-stage.html">QA Outsourcing Isn't One Thing: Managed Team vs. Staff Augmentation vs. Contract-to-Hire</a></h2>
-        <p>Three different arrangements get pitched as one &mdash; here's who owns the risk, who runs the day-to-day work, and which model actually fits where your team is right now.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Engagement Models</span><span>Buyer's Guide</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>Staff augmentation</dt>
-          <dd>Engineers join your team under your own leadership &mdash; you keep control and build in-house QA knowledge, and the risk of using them well sits with you.</dd>
-          <dt>Managed team</dt>
-          <dd>A vendor runs a defined QA scope against agreed SLAs &mdash; less day-to-day management for you, but less process knowledge stays in-house.</dd>
-          <dt>Contract-to-Hire</dt>
-          <dd>A bounded 30&ndash;90 day trial for a specific hiring decision, not a third engagement shape &mdash; the vendor carries the risk of an unknown hire until you're ready to convert.</dd>
-        </dl>
-        <div class="result-card"><span class="big">Not interchangeable</span><span class="small">managed team, staff augmentation, and Contract-to-Hire answer three different questions</span></div>
-        <a href="qa-outsourcing-models-which-fits-your-stage.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: QA Outsourcing Isn't One Thing: Managed Team vs. Staff Augmentation vs. Contract-to-Hire">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Release Engineering</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 5, 2026</p>
-        <h2><a href="agentic-qa-2026-release-cycle.html">Agentic QA in 2026: What Autonomous Test Agents Actually Change for Your Release Cycle</a></h2>
-        <p>Beyond faster regression &mdash; what changes when a test agent sits inside CI/CD itself, what that does to release cadence, and what it means for evaluating and pricing a QA partner.</p>
-        <div class="case-meta"><span>AI &amp; Automation</span><span>Release Engineering</span><span>Agentic QA</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The shift</dt>
-          <dd>Commit-triggered agents analyze a code change, select relevant test scenarios, execute across web/API/integration layers, and investigate failures &mdash; testing scoped to the change, not a scheduled full-suite run.</dd>
-          <dt>What's compressing</dt>
-          <dd>One vendor case (ThinkSys/Boostlingo) reports a 5&ndash;7 day test cycle dropping to ~2 hours; a 2026 multi-agent architecture study reports up to 60% fewer invalid generated tests and a 30% coverage improvement over single-model baselines.</dd>
-          <dt>What still needs a human</dt>
-          <dd>A faster test cycle removes a bottleneck, not the release decision &mdash; rollback readiness, flagged-but-not-blocking calls, and coverage gaps still need a person to sign off.</dd>
-        </dl>
-        <div class="result-card"><span class="big">Days &rarr; Hours</span><span class="small">reported 2026 test-cycle compression with agentic QA embedded in CI/CD</span></div>
-        <a href="agentic-qa-2026-release-cycle.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: Agentic QA in 2026: What Autonomous Test Agents Actually Change for Your Release Cycle">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Time Zones</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 3, 2026</p>
-        <h2><a href="qa-outsourcing-time-zones-uk-au-apac-buyers-guide.html">A Buyer's Guide to QA Outsourcing Time Zones: Working Across UK/AU/APAC Hours</a></h2>
-        <p>The real time-zone math between India and UK, Australian, and APAC business hours &mdash; and the two scheduling models that make live overlap actually happen.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Time Zones</span><span>UK &amp; AU &amp; APAC</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The real question</dt>
-          <dd>Not "24/7 coverage," but a specific, written overlap window &mdash; 2&ndash;4 live hours is generally enough for standups and real-time triage, with the rest handled async.</dd>
-          <dt>The math</dt>
-          <dd>IST is a fixed UTC+5:30. UK runs 4.5&ndash;5.5 hrs behind (natural overlap, no shift needed); Singapore/Malaysia/Philippines run 2.5 hrs ahead; Australia runs 4.5&ndash;5.5 hrs ahead, seasonally &mdash; needing a deliberately shifted IST block, same model as US engagements.</dd>
-          <dt>The takeaway</dt>
-          <dd>Ask for the exact scheduled window in writing, what happens to defects found outside it, and whether that window is a fixed default or set per engagement.</dd>
-        </dl>
-        <div class="result-card"><span class="big">2&ndash;4 hrs</span><span class="small">the live overlap window that's generally enough &mdash; everything else runs async</span></div>
-        <a href="qa-outsourcing-time-zones-uk-au-apac-buyers-guide.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: A Buyer's Guide to QA Outsourcing Time Zones: Working Across UK/AU/APAC Hours">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Cost &amp; Risk</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published September 30, 2026</p>
-        <h2><a href="in-house-vs-outsourced-qa-cost-risk-comparison.html">In-House vs. Outsourced QA: A Cost and Risk Comparison for Startups</a></h2>
-        <p>What a fully-loaded QA hire actually costs vs. outsourcing &mdash; and the risks on both sides that a rate card won't show you.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Cost Comparison</span><span>Hiring Risk</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The cost side</dt>
-          <dd>A fully-loaded US QA hire runs $130,000&ndash;$235,000/yr once benefits, tooling, and ramp time are counted; outsourcing models range from $15,000&ndash;$50,000/month agency rates to $18&ndash;$85/hr blended offshore/nearshore rates, with typical savings of 40&ndash;70% versus in-house.</dd>
-          <dt>The risk side</dt>
-          <dd>~70% of companies have brought some outsourced work back in-house in the past five years, and 50&ndash;70% of failed outsourcing engagements fail within the first 60 days &mdash; while a bad in-house hire is commonly estimated to cost ~30% of first-year salary.</dd>
-          <dt>The takeaway</dt>
-          <dd>The model matters more than the vendor: a trial-period structure with real working-hours overlap addresses both sides' biggest failure points at once.</dd>
-        </dl>
-        <div class="result-card"><span class="big">40&ndash;70%</span><span class="small">typical cost reduction from outsourcing vs. in-house, before weighing risk</span></div>
-        <a href="in-house-vs-outsourced-qa-cost-risk-comparison.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: In-House vs. Outsourced QA: A Cost and Risk Comparison for Startups">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Process</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 1, 2026</p>
-        <h2><a href="follow-the-sun-qa-handoff-24-hour-dev-cycle.html">The Follow-the-Sun QA Handoff: A 24-Hour Dev Cycle, Not an Overnight Gap</a></h2>
-        <p>How a short daily sync turns an offshore time-zone gap into round-the-clock progress &mdash; devs ship, QA tests overnight, devs return to tested code.</p>
-        <div class="case-meta"><span>QA Outsourcing</span><span>Process</span><span>US &amp; UK Teams</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The pattern</dt>
-          <dd>QA is scheduled in a time zone roughly opposite the dev team's, with a short 1&ndash;2 hour daily overlap for handoff and sync &mdash; then QA tests what shipped that day while developers are offline.</dd>
-          <dt>Why it works</dt>
-          <dd>The value isn't the overlap hours themselves; it's the many hours QA is working while the dev team is asleep, with bugs and status already filed by the time developers are back online.</dd>
-          <dt>Where it fits</dt>
-          <dd>Strongest for US teams, where the India time-zone offset is large; UK/Europe teams already get near-full-day overlap directly, so the handoff matters most at the edges of the day.</dd>
-        </dl>
-        <div class="result-card"><span class="big">1&ndash;2 hrs</span><span class="small">the only daily live overlap a follow-the-sun handoff needs</span></div>
-        <a href="follow-the-sun-qa-handoff-24-hour-dev-cycle.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: The Follow-the-Sun QA Handoff: A 24-Hour Dev Cycle, Not an Overnight Gap">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; AI &amp; Automation</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 2, 2026</p>
-        <h2><a href="ai-qa-agents-cut-regression-testing-time.html">How AI QA Agents Are Cutting Regression Testing Time</a></h2>
-        <p>Agentic QA is measurably cutting regression cycles in real 2026 deployments &mdash; what's actually different, what the evidence shows, and what it means for evaluating a QA partner.</p>
-        <div class="case-meta"><span>AI &amp; Automation</span><span>Regression Testing</span><span>Agentic QA</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The numbers</dt>
-          <dd>Vendor case studies report large cuts to regression cycle time and manual effort from agentic tooling &mdash; but those figures come from vendors' own marketing, not independent audits, so treat any single statistic as directional.</dd>
-          <dt>Why now</dt>
-          <dd>Gartner forecasts up to 40% of enterprise applications will feature task-specific AI agents by end of 2026, up from under 5% in 2025 &mdash; an app-wide forecast, not QA-specific, but the clearest independently-sourced marker of how fast this is moving.</dd>
-          <dt>What to ask a vendor</dt>
-          <dd>Not "do you use AI," but which parts of regression the agent owns end-to-end, what human review still gates before release, and whether there's a real before/after cycle-time number.</dd>
-        </dl>
-        <div class="result-card"><span class="big">Up to 40%</span><span class="small">of enterprise applications projected to carry task-specific AI agents by end of 2026, per Gartner</span></div>
-        <a href="ai-qa-agents-cut-regression-testing-time.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: How AI QA Agents Are Cutting Regression Testing Time">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Performance Testing</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 4, 2026</p>
-        <h2><a href="performance-testing-checklist-before-product-launch.html">Performance Testing Checklist Before Your Next Product Launch</a></h2>
-        <p>Which tests to run (load, stress, spike, soak), what to measure, and why skipping it is the most common way launches break in public.</p>
-        <div class="case-meta"><span>Performance Testing</span><span>Pre-Launch</span><span>Checklist</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The checklist</dt>
-          <dd>Set an SLO before testing, test against a production-like environment with real traffic patterns, include third-party dependencies, watch the golden signals live, and wire a regression gate into CI/CD so it isn't a one-time pre-launch fire drill.</dd>
-          <dt>Why it matters</dt>
-          <dd>Investing in faster Largest Contentful Paint produced a 53.37% increase in revenue per visitor and a 33.13% increase in conversion rate in Rakuten 24's own A/B-tested Core Web Vitals case study &mdash; and unplanned downtime runs an estimated $14,000&ndash;$23,750 per minute at mid-size-to-enterprise scale.</dd>
-          <dt>The takeaway</dt>
-          <dd>Load, stress, spike, and soak testing each answer a different failure mode &mdash; a launch checklist that only runs one of them is only covering one of the four ways a launch can break.</dd>
-        </dl>
-        <div class="result-card"><span class="big">$14K&ndash;$23.75K</span><span class="small">estimated cost per minute of unplanned downtime a pre-launch load test is built to catch</span></div>
-        <a href="performance-testing-checklist-before-product-launch.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: Performance Testing Checklist Before Your Next Product Launch">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-    <div class="case">
-      <div>
-        <span class="mono case-tag">Blog &middot; Hiring Strategy</span>
-        <p style="font-size:12.5px; color:var(--text-dim); margin:4px 0 0;">Published October 1, 2026</p>
-        <h2><a href="what-is-contract-to-hire-qa-staffing.html">What Is Contract-to-Hire QA Staffing (and Why It Reduces Hiring Risk)</a></h2>
-        <p>A plain-language guide for Indian hiring teams &mdash; how the trial-before-you-commit model works, and why attrition and bad-hire costs make it a safer path to a permanent QA hire.</p>
-        <div class="case-meta"><span>Hiring Strategy</span><span>QA Staffing</span><span>India Hiring</span></div>
-      </div>
-      <div class="case-body">
-        <dl>
-          <dt>The risk side</dt>
-          <dd>ICRA reports large Indian IT services firms' attrition easing to roughly 12.8% by Q3 FY25, down from 22.3% in Q3 FY23, and even conservative industry estimates put a bad hire's cost well above recruiting spend alone once lost productivity and backfill recruiting are counted.</dd>
-          <dt>The model</dt>
-          <dd>A pre-vetted QA engineer works on the staffing partner's payroll for an agreed trial period; if it's a fit, the engineer converts to your payroll &mdash; if not, you walk away with no severance or agency fee sunk.</dd>
-          <dt>The proof</dt>
-          <dd>An 11-engineer QA buildout where all 11 engineers placed later converted to full-time payroll on the client's side.</dd>
-        </dl>
-        <div class="result-card"><span class="big">22% &rarr; 25%</span><span class="small">share of hiring at Indian GCCs that is now flexible/contractual, FY26</span></div>
-        <a href="what-is-contract-to-hire-qa-staffing.html" style="display:inline-block; margin-top:16px; font-size:13.5px; font-weight:700; color:var(--accent-2);" aria-label="Read the full post: What Is Contract-to-Hire QA Staffing (and Why It Reduces Hiring Risk)">Read the full post &rarr;</a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="closing">
-      <h2>Weighing in-house vs. outsourced QA?</h2>
-      <p>Tell us what you're testing and where it's breaking. We reply within one business day.</p>
-      <a class="btn-grad" href="/#contact">Book a Consult</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-row">
-      <span>&copy; QAINfinity</span>
-      <a href="../contract-to-hire/" style="font-weight:700;">Contract-to-Hire</a>
-      <a href="../release-readiness/" style="font-weight:700;">Release Readiness</a>
-      <a href="../faq/" style="font-weight:700;">FAQ</a>
-      <span>info@qainfinity.com &nbsp;&middot;&nbsp; +91-9540752593</span>
-    </div>
-    <p class="foot-legal">QAInfinity Private Limited &middot; Gurugram, Haryana, India</p>
-  </div>
-</footer>
-
-<script>
-document.querySelectorAll('a[href="#contact"], a[href$="index.html#contact"], a[href$="/#contact"]').forEach(function (link) {
-  link.addEventListener('click', function () {
-    try { sessionStorage.setItem('qain_contact_source', link.textContent.trim()); } catch (e) {}
-  });
-});
-</script>
+<section class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="../">Home</a> / Blog</div>
+<h1>Mobile test automation, explained for busy QA teams.</h1>
+<p class="lead">Practical guides on sanity testing, smoke testing and moving from manual QA to automation.</p>
+</div></section>
+<section><div class="wrap narrow"><div class="post-list"><a class="post-card" href="../blog/smoke-vs-sanity-testing-mobile-apps/"><span class="small">6 min read</span><h2>Smoke testing vs sanity testing for mobile apps: what to automate first</h2><p>The difference between smoke and sanity testing for mobile apps, when to run each, and why a sanity suite is usually the best first thing to automate.</p><span class="read">Read the article →</span></a><a class="post-card" href="../blog/manual-qa-to-mobile-test-automation/"><span class="small">7 min read</span><h2>How to move from manual QA to mobile test automation in 30 days</h2><p>A practical 30-day plan for lean mobile QA teams starting automation: pick the right flows, prepare test data, automate, and keep the suite stable.</p><span class="read">Read the article →</span></a><a class="post-card" href="../blog/mobile-app-sanity-test-checklist/"><span class="small">5 min read</span><h2>Mobile app sanity test checklist: the flows to automate first</h2><p>A checklist of the flows most mobile teams include in their sanity test suite, from install and login to payments, with tips on test data and scope.</p><span class="read">Read the article →</span></a></div></div></section>
+<section class="final"><div class="wrap">
+<h2>See your sanity suite running in 30 days.</h2><p class="lead">Book a 30-minute call. We agree the scope together, and you don’t pay until the suite is live.</p>
+<div class="btn-row"><a class="btn btn-primary" href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a call <span class="arrow">→</span></a><a class="btn btn-ghost" href="../free-app-preview/">Get a free app preview</a></div>
+<p class="call-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 minutes with Nitesh, the founder. You leave with a written scope and a start date.</p>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="brand" href="../" aria-label="QAInfinity home"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#14171A" stroke="#35E28A" stroke-width="4"/><text x="14" y="76" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#6B7280">$</text><polyline points="52,34 78,60 52,86" fill="none" stroke="#35E28A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="90" y="46" width="13" height="28" rx="3" fill="#35E28A"/></svg><span class="brand-word">qain<b>finity</b></span></a>
+<p style="margin-top:14px;max-width:360px">AI-native mobile app test automation. Your sanity suite live in 30 days, and you don't pay until it is.</p>
+<p style="margin-top:14px"><a href="https://calendar.app.google/xC6LgzU2Z4uWEF7S6" target="_blank" rel="noopener">Book a 30-minute call</a></p>
+</div>
+<div><h3>Service</h3><ul>
+<li><a href="../how-it-works/">How it works</a></li>
+<li><a href="../free-app-preview/">Free app preview</a></li>
+<li><a href="../faq/">FAQ</a></li>
+</ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../blog/">Blog</a></li>
+<li><a href="https://www.linkedin.com/company/qain-finity/" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul></div>
+<div><h3>Contact</h3><ul>
+<li><a href="mailto:info@qainfinity.com">info@qainfinity.com</a></li>
+<li><a href="https://wa.me/919540752593" target="_blank" rel="noopener">WhatsApp +91 95407 52593</a></li>
+<li>Gurugram, India</li>
+</ul></div>
+</div>
+<div class="foot-bottom"><span>© 2026 QAInfinity Private Limited</span><button class="motion-toggle" type="button" aria-pressed="false">Turn animations off</button></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/919540752593?text=Hi%20Nitesh%2C%20I%27d%20like%20to%20know%20more%20about%20QAInfinity%27s%20mobile%20test%20automation." target="_blank" rel="noopener" aria-label="Chat with QAInfinity on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-label">WhatsApp</span></a>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
