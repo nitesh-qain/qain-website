@@ -15,6 +15,14 @@
   };
   applyMotion();
 
+  /* Funnel tracking: which button on which page leads to a call or a chat */
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest?.('a[href]');
+    if (!a) return;
+    const name = a.href.includes('calendar.app.google') ? 'book_call_click' : a.href.includes('wa.me/') ? 'whatsapp_click' : a.pathname?.endsWith('/free-app-preview/') ? 'preview_cta_click' : '';
+    if (name) window.gtag?.('event', name, { placement: a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : a.closest('.hero') ? 'hero' : 'body', page: location.pathname });
+  });
+
   /* Mobile menu */
   const menuBtn = document.querySelector('.menu-btn');
   const nav = document.getElementById('nav');
@@ -189,7 +197,7 @@
       const btn = form.querySelector('button[type=submit]');
       btn.disabled = true; btn.textContent = 'Sending…';
       const book = form.dataset.book || '';
-      const callOffer = book ? '<div class="result-call"><b>Book a call while we build it.</b><p>30 minutes with Nitesh, the founder. You leave with a written scope and a start date for your full sanity suite.</p><a class="btn btn-primary" href="' + esc(book) + '" target="_blank" rel="noopener">Book a 30-minute call <span class="arrow">→</span></a></div>' : '';
+      const callOffer = book ? '<div class="result-call"><b>Book a call while we build it.</b><p>30 minutes with Nitesh, the founder. You leave with a written scope and a start date for your critical flow suite.</p><a class="btn btn-primary" href="' + esc(book) + '" target="_blank" rel="noopener">Book a 30-minute call <span class="arrow">→</span></a></div>' : '';
       const okMsg = '<h3>Thanks, your request is in.</h3><p>We will confirm by email the same working day, and we usually send your preview within 3 working days to <b>' + esc(d.email) + '</b>. If your app needs a login, we will email you at that address.</p>' + callOffer;
       try {
         if ((d.website || '').trim()) throw new Error('Rejected');

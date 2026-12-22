@@ -442,3 +442,28 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation:none
 @media(min-width:941px) and (max-height:549px){.hero .demo{--hz:.64}}
 /* Narrow desktops: icon-only WhatsApp button so it never sits over the hero test card */
 @media(min-width:941px) and (max-width:1219px){.wa-float{width:48px;padding:0;justify-content:center}.wa-float .wa-label{display:none}}
+
+/* Proof numbers */
+.stats{margin:0;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-1);overflow:hidden}
+.stats div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 26px;border-top:1px solid var(--line)}
+.stats div:first-child{border-top:0}
+.stats dt{color:var(--muted);font-size:15px}
+.stats dd{margin:0;font:700 clamp(20px,2.2vw,26px)/1.2 var(--head);color:var(--ink);text-align:right}
+.stats .hi{background:#f7fbf8}
+.stats .hi dd{color:#0e7a4b}
+.for-tag{margin-bottom:12px}
+.float-chip small{font-size:12px}
+
+/* Comparison table on phones: one card per question, our answer first */
+@media(max-width:700px){
+  .cmp-wrap{overflow:visible;border:0;background:none;box-shadow:none}
+  .cmp{min-width:0;display:block}
+  .cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .cmp tbody{display:grid;gap:16px}
+  .cmp tbody tr{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-1)}
+  .cmp tbody th{width:auto;padding:14px 16px;font:700 16px/1.35 var(--head);color:var(--ink);border-bottom:1px solid var(--line)}
+  .cmp tbody td{padding:12px 16px;border-bottom:1px solid var(--line)}
+  .cmp tbody td::before{content:attr(data-l);display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:2px}
+  .cmp tbody td.us{order:1}.cmp tbody th{order:0}.cmp tbody td:not(.us){order:2}
+  .cmp tbody td.us::before{color:#0e7a4b}
+}
