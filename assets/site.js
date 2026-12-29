@@ -15,12 +15,18 @@
   };
   applyMotion();
 
+  /* WhatsApp links: the number lives only here, so it is never in the page text for search engines to list */
+  for (const a of document.querySelectorAll('[data-wa]')) {
+    const text = a.dataset.wa;
+    a.href = 'https://wa.me/' + ['91', '95407', '52593'].join('') + (text ? '?text=' + encodeURIComponent(text) : '');
+  }
+
   /* Funnel tracking: which button on which page leads to a call or a chat */
   document.addEventListener('click', (e) => {
     const a = e.target.closest?.('a[href]');
     if (!a) return;
-    const name = a.href.includes('calendar.app.google') ? 'book_call_click' : a.href.includes('wa.me/') ? 'whatsapp_click' : a.pathname?.endsWith('/free-app-preview/') ? 'preview_cta_click' : '';
-    if (name) window.gtag?.('event', name, { placement: a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : a.closest('.hero') ? 'hero' : 'body', page: location.pathname });
+    const name = a.href.includes('calendar.app.google') ? 'book_call_click' : a.href.includes('wa.me/') ? 'whatsapp_click' : a.pathname?.endsWith('/free-app-preview/') ? 'preview_cta_click' : a.hostname === 'go.qainfinity.com' ? 'hiring_site_click' : '';
+    if (name) window.gtag?.('event', name, { placement: a.closest('.svc-bar') ? 'switch' : a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : a.closest('.hero') ? 'hero' : 'body', page: location.pathname });
   });
 
   /* Mobile menu */
