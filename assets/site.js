@@ -15,6 +15,12 @@
   };
   applyMotion();
 
+  /* WhatsApp links: the number lives only here, so it is never in the page text for search engines to list */
+  for (const a of document.querySelectorAll('[data-wa]')) {
+    const text = a.dataset.wa;
+    a.href = 'https://wa.me/' + ['91', '93155', '52593'].join('') + (text ? '?text=' + encodeURIComponent(text) : '');
+  }
+
   /* Funnel tracking: which button on which page leads to a call or a chat */
   document.addEventListener('click', (e) => {
     const a = e.target.closest?.('a[href]');
