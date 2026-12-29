@@ -53,6 +53,20 @@ a:hover{color:var(--accent-hover)}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .arrow{transition:transform .2s}.btn:hover .arrow{transform:translateX(3px)}
 
+/* Service switch: scrolls away, the header below it stays sticky */
+.svc-bar{background:var(--ink)}
+.svc-bar .wrap{display:flex}
+.svc-bar a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;color:#fff;font:500 14px/1.2 var(--body);text-decoration:none;white-space:nowrap}
+.svc-bar a:hover{background:#252b33;color:#fff}
+.svc-bar a[aria-current]{background:#fff;color:var(--ink);font-weight:600}
+.svc-bar a:focus-visible{outline-color:var(--accent);outline-offset:-3px}
+.svc-short{display:none}
+@media(max-width:560px){
+  .svc-bar .wrap{padding:0}
+  .svc-bar a{flex:1 1 0;justify-content:center;padding:0 8px}
+  .svc-long{display:none}.svc-short{display:inline}
+}
+
 /* Header */
 .site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
 .head-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
@@ -427,7 +441,7 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation:none
 
 /* Hero phone (desktop): full size, top level with the headline, sitting at the left of its column so the
    steps card ends well left of the floating WhatsApp button. Shrinks only when the window is too short
-   to show the whole phone (header 68 + hero top 32 + offset 42 = 142px above it). */
+   to show the whole phone (switch bar 44 + header 68 + hero top 32 + offset 42 = 186px above it). */
 @media(min-width:941px){
   .hero{padding-top:32px}
   .hero-grid{align-items:start}
@@ -435,11 +449,11 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation:none
   .hero .demo .steps-card{right:-6px}
   .hero .demo .float-chip{left:auto;right:-6px}
 }
-@media(min-width:941px) and (max-height:705px){.hero .demo{--hz:.9}}
-@media(min-width:941px) and (max-height:650px){.hero .demo{--hz:.82}}
-@media(min-width:941px) and (max-height:605px){.hero .demo{--hz:.78}}
-@media(min-width:941px) and (max-height:583px){.hero .demo{--hz:.72}}
-@media(min-width:941px) and (max-height:549px){.hero .demo{--hz:.64}}
+@media(min-width:941px) and (max-height:749px){.hero .demo{--hz:.9}}
+@media(min-width:941px) and (max-height:694px){.hero .demo{--hz:.82}}
+@media(min-width:941px) and (max-height:649px){.hero .demo{--hz:.78}}
+@media(min-width:941px) and (max-height:627px){.hero .demo{--hz:.72}}
+@media(min-width:941px) and (max-height:593px){.hero .demo{--hz:.64}}
 /* Narrow desktops: icon-only WhatsApp button so it never sits over the hero test card */
 @media(min-width:941px) and (max-width:1219px){.wa-float{width:48px;padding:0;justify-content:center}.wa-float .wa-label{display:none}}
 
