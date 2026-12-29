@@ -482,6 +482,14 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation:none
   .cmp tbody td.us::before{color:#0e7a4b}
 }
 
+/* Client quote */
+.client-quote{margin:0;padding:26px 28px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-1)}
+.client-quote blockquote,.prose .client-quote blockquote{margin:0;padding:0;border:0;background:none;font:600 clamp(18px,1.7vw,22px)/1.4 var(--head);color:var(--ink)}
+.client-quote figcaption{margin-top:14px;font-size:15px;color:var(--muted)}
+.client-quote figcaption b{display:block;color:var(--ink)}
+.proof .client-quote{grid-column:1/-1}
+.prose .client-quote{margin-top:28px}
+
 /* Case study */
 .cs-tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:5px 13px;font:600 13px/1.4 var(--body);vertical-align:middle}
 .cs-logo{display:inline-block;height:20px;width:auto;margin-left:16px;vertical-align:middle}
